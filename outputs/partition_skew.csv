@@ -1,0 +1,6 @@
+key,distinct_keys,largest_key,reducer_0,reducer_1,reducer_2,reducer_3,max_over_mean
+event_id,720,1,179,181,179,181,1.01
+host,6,129,246,119,129,226,1.37
+event_type,5,226,52,289,0,379,2.11
+host|event_type,30,43,121,155,201,243,1.35
+source_ip,232,8,187,193,171,169,1.07

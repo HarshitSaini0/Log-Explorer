@@ -1,0 +1,20 @@
+{
+  "input_records": 19,
+  "clean_records": 5,
+  "rejected_records": 12,
+  "exact_duplicates_removed": 1,
+  "conflicting_ids_resolved": 1,
+  "missing_user_filled": 1,
+  "rejected_by_reason": {
+    "blank_line": 1,
+    "invalid_event_id": 1,
+    "invalid_event_type": 1,
+    "invalid_host": 1,
+    "invalid_severity": 1,
+    "invalid_source_ip": 1,
+    "invalid_timestamp": 2,
+    "invalid_user": 1,
+    "unparseable_csv": 1,
+    "wrong_field_count": 2
+  }
+}

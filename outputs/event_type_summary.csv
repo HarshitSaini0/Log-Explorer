@@ -1,0 +1,6 @@
+event_type,events,percent
+login_failed,226,31.4
+login_success,221,30.7
+file_access,158,21.9
+malware_alert,63,8.8
+privilege_change,52,7.2

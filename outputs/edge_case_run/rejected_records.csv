@@ -1,0 +1,13 @@
+reason,raw_line
+blank_line,
+invalid_event_id,"abc,2026-10-01T06:36:00,host-B,carol,file_access,10.0.0.3,low"
+invalid_event_type,"8,2026-10-01T06:31:00,host-B,carol,reboot,10.0.0.3,low"
+invalid_host,"7,2026-10-01T06:30:00,,carol,file_access,10.0.0.3,low"
+invalid_severity,"10,2026-10-01T06:33:00,host-B,carol,file_access,10.0.0.3,urgent"
+invalid_source_ip,"9,2026-10-01T06:32:00,host-B,carol,file_access,999.0.0.3,low"
+invalid_timestamp,"5,not-a-time,host-B,carol,file_access,10.0.0.3,low"
+invalid_timestamp,"6,2026-13-01T06:00:00,host-B,carol,file_access,10.0.0.3,low"
+invalid_user,"14,2026-10-01T06:38:00,host-B,car|ol,file_access,10.0.0.3,low"
+unparseable_csv,"13,2026-10-01T06:37:00,host-B,""carol,file_access,10.0.0.3,low"
+wrong_field_count,"11,2026-10-01T06:34:00,host-B,carol,file_access,10.0.0.3"
+wrong_field_count,"12,2026-10-01T06:35:00,host-B,carol,file_access,10.0.0.3,low,extra"

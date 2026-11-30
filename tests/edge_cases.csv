@@ -1,0 +1,20 @@
+event_id,timestamp,host,user,event_type,source_ip,severity
+1,2026-10-01T06:00:00,host-A,alice,login_failed,10.0.0.1,low
+2,2026-10-01T06:05:00,host-A,,login_failed,10.0.0.1,high
+3,2026-10-01T06:10:00,  HOST-a  ,Bob, LOGIN_SUCCESS ,10.0.0.2,Medium
+3,2026-10-01T06:10:00,host-A,bob,login_success,10.0.0.2,medium
+4,2026-10-01T06:20:00,host-B,carol,file_access,10.0.0.3,low
+4,2026-10-01T06:20:00,host-B,carol,malware_alert,10.0.0.3,low
+5,not-a-time,host-B,carol,file_access,10.0.0.3,low
+6,2026-13-01T06:00:00,host-B,carol,file_access,10.0.0.3,low
+7,2026-10-01T06:30:00,,carol,file_access,10.0.0.3,low
+8,2026-10-01T06:31:00,host-B,carol,reboot,10.0.0.3,low
+9,2026-10-01T06:32:00,host-B,carol,file_access,999.0.0.3,low
+10,2026-10-01T06:33:00,host-B,carol,file_access,10.0.0.3,urgent
+11,2026-10-01T06:34:00,host-B,carol,file_access,10.0.0.3
+12,2026-10-01T06:35:00,host-B,carol,file_access,10.0.0.3,low,extra
+abc,2026-10-01T06:36:00,host-B,carol,file_access,10.0.0.3,low
+13,2026-10-01T06:37:00,host-B,"carol,file_access,10.0.0.3,low
+14,2026-10-01T06:38:00,host-B,car|ol,file_access,10.0.0.3,low
+
+15,2026-10-01T13:00:00,host-C,dan,privilege_change,10.0.0.4,high

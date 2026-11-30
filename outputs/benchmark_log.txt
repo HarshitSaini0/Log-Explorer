@@ -1,0 +1,17 @@
+Python 3.13.18, Linux, 2 CPU cores
+{'events': 720, 'map_tasks': 1, 'combiner': 'no', 'shuffle_records': 5450, 'shuffle_bytes': 146966, 'median_seconds': 0.092, 'min_seconds': 0.089, 'max_seconds': 0.097}
+{'events': 720, 'map_tasks': 1, 'combiner': 'yes', 'shuffle_records': 518, 'shuffle_bytes': 15971, 'median_seconds': 0.126, 'min_seconds': 0.123, 'max_seconds': 0.13}
+{'events': 720, 'map_tasks': 4, 'combiner': 'no', 'shuffle_records': 5450, 'shuffle_bytes': 146966, 'median_seconds': 0.102, 'min_seconds': 0.094, 'max_seconds': 0.11}
+{'events': 720, 'map_tasks': 4, 'combiner': 'yes', 'shuffle_records': 1060, 'shuffle_bytes': 31579, 'median_seconds': 0.167, 'min_seconds': 0.155, 'max_seconds': 0.174}
+{'events': 7200, 'map_tasks': 1, 'combiner': 'no', 'shuffle_records': 54500, 'shuffle_bytes': 1469660, 'median_seconds': 0.347, 'min_seconds': 0.34, 'max_seconds': 0.361}
+{'events': 7200, 'map_tasks': 1, 'combiner': 'yes', 'shuffle_records': 1922, 'shuffle_bytes': 71773, 'median_seconds': 0.403, 'min_seconds': 0.36, 'max_seconds': 0.429}
+{'events': 7200, 'map_tasks': 4, 'combiner': 'no', 'shuffle_records': 54500, 'shuffle_bytes': 1469660, 'median_seconds': 0.221, 'min_seconds': 0.209, 'max_seconds': 0.257}
+{'events': 7200, 'map_tasks': 4, 'combiner': 'yes', 'shuffle_records': 3018, 'shuffle_bytes': 101644, 'median_seconds': 0.281, 'min_seconds': 0.272, 'max_seconds': 0.285}
+{'events': 72000, 'map_tasks': 1, 'combiner': 'no', 'shuffle_records': 545000, 'shuffle_bytes': 14696600, 'median_seconds': 3.023, 'min_seconds': 2.945, 'max_seconds': 3.117}
+{'events': 72000, 'map_tasks': 1, 'combiner': 'yes', 'shuffle_records': 15962, 'shuffle_bytes': 626535, 'median_seconds': 3.041, 'min_seconds': 3.011, 'max_seconds': 3.113}
+{'events': 72000, 'map_tasks': 4, 'combiner': 'no', 'shuffle_records': 545000, 'shuffle_bytes': 14696600, 'median_seconds': 1.517, 'min_seconds': 1.466, 'max_seconds': 1.677}
+{'events': 72000, 'map_tasks': 4, 'combiner': 'yes', 'shuffle_records': 17048, 'shuffle_bytes': 657132, 'median_seconds': 1.497, 'min_seconds': 1.419, 'max_seconds': 1.569}
+{'events': 360000, 'map_tasks': 1, 'combiner': 'no', 'shuffle_records': 2725000, 'shuffle_bytes': 73483000, 'median_seconds': 15.464, 'min_seconds': 15.172, 'max_seconds': 15.783}
+{'events': 360000, 'map_tasks': 1, 'combiner': 'yes', 'shuffle_records': 78362, 'shuffle_bytes': 3090759, 'median_seconds': 14.67, 'min_seconds': 14.343, 'max_seconds': 15.187}
+{'events': 360000, 'map_tasks': 4, 'combiner': 'no', 'shuffle_records': 2725000, 'shuffle_bytes': 73483000, 'median_seconds': 7.668, 'min_seconds': 7.628, 'max_seconds': 7.76}
+{'events': 360000, 'map_tasks': 4, 'combiner': 'yes', 'shuffle_records': 79448, 'shuffle_bytes': 3122260, 'median_seconds': 6.769, 'min_seconds': 6.565, 'max_seconds': 7.079}

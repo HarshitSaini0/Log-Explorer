@@ -1,0 +1,4 @@
+host,events,login_failed,login_success,failed_login_percent
+host-A,3,2,1,66.7
+host-B,1,0,0,
+host-C,1,0,0,

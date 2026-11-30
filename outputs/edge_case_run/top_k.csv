@@ -1,0 +1,14 @@
+metric,rank,item,count,items_with_same_count
+combo,1,host-A|UNKNOWN|login_failed,1,5
+combo,2,host-A|alice|login_failed,1,5
+combo,3,host-A|bob|login_success,1,5
+combo,4,host-B|carol|file_access,1,5
+combo,5,host-C|dan|privilege_change,1,5
+host_events,1,host-A,3,1
+host_events,2,host-B,1,2
+host_events,3,host-C,1,2
+host_failed,1,host-A,2,1
+ip_failed,1,10.0.0.1,2,1
+user_failed,1,UNKNOWN,1,2
+user_failed,2,alice,1,2
+window_failed,1,host-A|2026-10-01T06:00,2,1

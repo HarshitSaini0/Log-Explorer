@@ -1,0 +1,10 @@
+if_basket_has,then_also_has,baskets,support,confidence,lift
+login_success,login_failed,92,0.59,0.767,0.988
+login_failed,login_success,92,0.59,0.76,0.988
+file_access,login_failed,79,0.506,0.76,0.979
+login_failed,file_access,79,0.506,0.653,0.979
+file_access + login_success,login_failed,58,0.372,0.753,0.971
+file_access,login_success,77,0.494,0.74,0.963
+login_success,file_access,77,0.494,0.642,0.963
+file_access + login_failed,login_success,58,0.372,0.734,0.954
+login_failed + login_success,file_access,58,0.372,0.63,0.946

@@ -1,0 +1,9 @@
+size,itemset,baskets,support
+1,login_failed,121,0.776
+1,login_success,120,0.769
+1,file_access,104,0.667
+1,malware_alert,47,0.301
+2,login_failed + login_success,92,0.59
+2,file_access + login_failed,79,0.506
+2,file_access + login_success,77,0.494
+3,file_access + login_failed + login_success,58,0.372

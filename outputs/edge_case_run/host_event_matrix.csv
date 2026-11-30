@@ -1,0 +1,4 @@
+host,file_access,login_failed,login_success,malware_alert,privilege_change
+host-A,0,2,1,0,0
+host-B,1,0,0,0,0
+host-C,0,0,0,0,1

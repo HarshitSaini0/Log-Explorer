@@ -1,0 +1,7 @@
+host,events,login_failed,login_success,failed_login_percent
+host-E,129,41,38,51.9
+host-D,126,42,41,50.6
+host-F,120,43,29,59.7
+host-B,119,31,35,47.0
+host-C,118,32,38,45.7
+host-A,108,37,40,48.1

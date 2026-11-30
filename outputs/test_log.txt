@@ -1,0 +1,26 @@
+test_all_rows_invalid_and_bad_bytes (test_pipeline.EdgeCaseTests.test_all_rows_invalid_and_bad_bytes) ... ok
+test_bad_settings (test_pipeline.EdgeCaseTests.test_bad_settings) ... ok
+test_edge_case_file (test_pipeline.EdgeCaseTests.test_edge_case_file) ... ok
+test_empty_and_header_only_files (test_pipeline.EdgeCaseTests.test_empty_and_header_only_files) ... ok
+test_missing_file (test_pipeline.EdgeCaseTests.test_missing_file) ... ok
+test_case_and_spaces_are_normalised (test_pipeline.ParsingTests.test_case_and_spaces_are_normalised) ... ok
+test_invalid_values_are_rejected (test_pipeline.ParsingTests.test_invalid_values_are_rejected) ... ok
+test_missing_user_is_kept (test_pipeline.ParsingTests.test_missing_user_is_kept) ... ok
+test_partitioner_is_stable_and_in_range (test_pipeline.ParsingTests.test_partitioner_is_stable_and_in_range) ... ok
+test_valid_row (test_pipeline.ParsingTests.test_valid_row) ... ok
+test_window_start (test_pipeline.ParsingTests.test_window_start) ... ok
+test_apriori_matches_brute_force (test_pipeline.RealDataTests.test_apriori_matches_brute_force) ... ok
+test_chi_square_uses_login_attempts (test_pipeline.RealDataTests.test_chi_square_uses_login_attempts) ... ok
+test_cleaning_totals (test_pipeline.RealDataTests.test_cleaning_totals) ... ok
+test_event_types (test_pipeline.RealDataTests.test_event_types) ... ok
+test_hosts (test_pipeline.RealDataTests.test_hosts) ... ok
+test_same_answers_for_any_task_count (test_pipeline.RealDataTests.test_same_answers_for_any_task_count) ... ok
+test_top_k_matches_full_sort (test_pipeline.RealDataTests.test_top_k_matches_full_sort) ... ok
+test_dedup_ignores_value_order (test_pipeline.RunnerTests.test_dedup_ignores_value_order) ... ok
+test_empty_job (test_pipeline.RunnerTests.test_empty_job) ... ok
+test_failed_script_raises (test_pipeline.RunnerTests.test_failed_script_raises) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 6.979s
+
+OK

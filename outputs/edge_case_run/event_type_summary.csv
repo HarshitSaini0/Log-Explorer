@@ -1,0 +1,5 @@
+event_type,events,percent
+login_failed,2,40.0
+file_access,1,20.0
+login_success,1,20.0
+privilege_change,1,20.0

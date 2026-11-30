@@ -1,0 +1,6 @@
+size,itemset,baskets,support
+1,file_access,1,0.333
+1,login_failed,1,0.333
+1,login_success,1,0.333
+1,privilege_change,1,0.333
+2,login_failed + login_success,1,0.333

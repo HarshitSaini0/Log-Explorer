@@ -1,0 +1,6 @@
+event_id,timestamp,host,user,event_type,source_ip,severity
+1,2026-10-01T06:00:00,host-A,alice,login_failed,10.0.0.1,low
+2,2026-10-01T06:05:00,host-A,UNKNOWN,login_failed,10.0.0.1,high
+3,2026-10-01T06:10:00,host-A,bob,login_success,10.0.0.2,medium
+4,2026-10-01T06:20:00,host-B,carol,file_access,10.0.0.3,low
+15,2026-10-01T13:00:00,host-C,dan,privilege_change,10.0.0.4,high

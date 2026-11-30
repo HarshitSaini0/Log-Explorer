@@ -1,0 +1,6 @@
+key,distinct_keys,largest_key,reducer_0,reducer_1,reducer_2,reducer_3,max_over_mean
+event_id,5,1,1,1,1,2,1.6
+host,3,3,0,1,0,4,3.2
+event_type,4,2,1,2,0,2,1.6
+host|event_type,4,2,0,0,1,4,3.2
+source_ip,4,2,1,1,0,3,2.4

@@ -1,0 +1,122 @@
+========================================================================
+CYBERSECURITY LOG EXPLORER
+========================================================================
+Input: tests/edge_cases.csv
+Settings: k=5, window=6h, min_support=0.30, min_confidence=0.60, maps=4, reducers=2
+
+Cleaning
+  measure                   value
+  ------------------------  -----
+  input_records             19
+  clean_records             5
+  rejected_records          12
+  exact_duplicates_removed  1
+  conflicting_ids_resolved  1
+  missing_user_filled       1
+
+Rejected lines by reason
+  reason              lines
+  ------------------  -----
+  blank_line          1
+  invalid_event_id    1
+  invalid_event_type  1
+  invalid_host        1
+  invalid_severity    1
+  invalid_source_ip   1
+  invalid_timestamp   2
+  invalid_user        1
+  unparseable_csv     1
+  wrong_field_count   2
+
+Event types
+  event_type        events  percent
+  ----------------  ------  -------
+  login_failed      2       40.0
+  file_access       1       20.0
+  login_success     1       20.0
+  privilege_change  1       20.0
+
+Hosts (most active first)
+  host    events  failed  success  failed_%
+  ------  ------  ------  -------  --------
+  host-A  3       2       1        66.7
+  host-B  1       0       0
+  host-C  1       0       0
+
+Top 5: failed logins by host
+  rank  item    count  tied
+  ----  ------  -----  ----
+  1     host-A  2      1
+
+Top 5: failed logins by user
+  rank  item     count  tied
+  ----  -------  -----  ----
+  1     UNKNOWN  1      2
+  2     alice    1      2
+
+Top 5: failed logins by source IP
+  rank  item      count  tied
+  ----  --------  -----  ----
+  1     10.0.0.1  2      1
+
+Top 5: host|user|event combinations
+  rank  item                         count  tied
+  ----  ---------------------------  -----  ----
+  1     host-A|UNKNOWN|login_failed  1      5
+  2     host-A|alice|login_failed    1      5
+  3     host-A|bob|login_success     1      5
+  4     host-B|carol|file_access     1      5
+  5     host-C|dan|privilege_change  1      5
+
+Top 5: host|window with most failed logins
+  rank  item                     count  tied
+  ----  -----------------------  -----  ----
+  1     host-A|2026-10-01T06:00  2      1
+
+Frequent event-type itemsets (3 host/window baskets)
+  size  itemset                       baskets  support
+  ----  ----------------------------  -------  -------
+  1     file_access                   1        0.333
+  1     login_failed                  1        0.333
+  1     login_success                 1        0.333
+  1     privilege_change              1        0.333
+  2     login_failed + login_success  1        0.333
+
+Association rules (highest lift first)
+  if             then           baskets  support  confidence  lift
+  -------------  -------------  -------  -------  ----------  ----
+  login_failed   login_success  1        0.333    1.0         3.0
+  login_success  login_failed   1        0.333    1.0         3.0
+
+Reducer load by key choice (4 reducers)
+  key              distinct_keys  largest_key  reducer_0  reducer_1  reducer_2  reducer_3  max_over_mean
+  ---------------  -------------  -----------  ---------  ---------  ---------  ---------  -------------
+  event_id         5              1            1          1          1          2          1.6
+  host             3              3            0          1          0          4          3.2
+  event_type       4              2            1          2          0          2          1.6
+  host|event_type  4              2            0          0          1          4          3.2
+  source_ip        4              2            1          1          0          3          2.4
+
+Salting the event_type key
+  salts  reducer_0  reducer_1  reducer_2  reducer_3  max_over_mean
+  -----  ---------  ---------  ---------  ---------  -------------
+  1      1          2          0          2          1.6
+  8      1          1          1          2          1.6
+
+Job statistics
+  job                    map_in  map_out  shuffle_rec  shuffle_bytes  out  seconds
+  ---------------------  ------  -------  -----------  -------------  ---  -------
+  clean                  20      19       19           1343           17   0.0813
+  aggregate              5       40       40           1084           29   0.1441
+  aggregate_no_combiner  5       40       40           1084           29   0.0683
+  top_k                  29      13       13           359            13   0.132
+  baskets                5       5        5            189            3    0.1112
+  apriori_pass_1         3       4        4            64             4    0.1079
+  apriori_pass_2         3       1        1            29             1    0.0638
+  apriori_pass_3         3       0        0            0              0    0.0635
+  salt_1_stage_a         5       5        5            79             4    0.0843
+  salt_1_stage_b         4       4        4            64             4    0.0613
+  salt_8_stage_a         5       5        5            89             5    0.0975
+  salt_8_stage_b         5       5        5            79             4    0.0596
+
+Reports written to outputs/edge_case_run

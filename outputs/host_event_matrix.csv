@@ -1,0 +1,7 @@
+host,file_access,login_failed,login_success,malware_alert,privilege_change
+host-A,19,37,40,7,5
+host-B,25,31,35,14,14
+host-C,23,32,38,13,12
+host-D,29,42,41,12,2
+host-E,32,41,38,7,11
+host-F,30,43,29,10,8

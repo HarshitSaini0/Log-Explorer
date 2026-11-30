@@ -1,0 +1,9 @@
+{
+  "input_records": 721,
+  "clean_records": 720,
+  "rejected_records": 0,
+  "exact_duplicates_removed": 1,
+  "conflicting_ids_resolved": 0,
+  "missing_user_filled": 1,
+  "rejected_by_reason": {}
+}

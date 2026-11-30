@@ -1,0 +1,218 @@
+[
+  {
+    "job": "clean",
+    "map_tasks": 4,
+    "reduce_tasks": 2,
+    "combiner": false,
+    "map_input_records": 722,
+    "map_output_records": 721,
+    "shuffle_records": 721,
+    "shuffle_bytes": 50403,
+    "reducer_input_records": [
+      361,
+      360
+    ],
+    "output_records": 720,
+    "seconds": 0.0965,
+    "counters": {
+      "clean.exact_duplicates_removed": 1,
+      "clean.header_lines": 1,
+      "clean.input_records": 721,
+      "clean.missing_user_filled": 1,
+      "clean.output_records": 720
+    }
+  },
+  {
+    "job": "aggregate",
+    "map_tasks": 4,
+    "reduce_tasks": 2,
+    "combiner": true,
+    "map_input_records": 720,
+    "map_output_records": 5450,
+    "shuffle_records": 1149,
+    "shuffle_bytes": 34960,
+    "reducer_input_records": [
+      604,
+      545
+    ],
+    "output_records": 518,
+    "seconds": 0.1567,
+    "counters": {}
+  },
+  {
+    "job": "aggregate_no_combiner",
+    "map_tasks": 4,
+    "reduce_tasks": 2,
+    "combiner": false,
+    "map_input_records": 720,
+    "map_output_records": 5450,
+    "shuffle_records": 5450,
+    "shuffle_bytes": 146966,
+    "reducer_input_records": [
+      2993,
+      2457
+    ],
+    "output_records": 518,
+    "seconds": 0.1129,
+    "counters": {}
+  },
+  {
+    "job": "top_k",
+    "map_tasks": 4,
+    "reduce_tasks": 2,
+    "combiner": true,
+    "map_input_records": 518,
+    "map_output_records": 421,
+    "shuffle_records": 40,
+    "shuffle_bytes": 1078,
+    "reducer_input_records": [
+      20,
+      20
+    ],
+    "output_records": 30,
+    "seconds": 0.19,
+    "counters": {}
+  },
+  {
+    "job": "baskets",
+    "map_tasks": 4,
+    "reduce_tasks": 2,
+    "combiner": true,
+    "map_input_records": 720,
+    "map_output_records": 720,
+    "shuffle_records": 569,
+    "shuffle_bytes": 21334,
+    "reducer_input_records": [
+      271,
+      298
+    ],
+    "output_records": 156,
+    "seconds": 0.1433,
+    "counters": {
+      "itemsets.baskets": 156
+    }
+  },
+  {
+    "job": "apriori_pass_1",
+    "map_tasks": 4,
+    "reduce_tasks": 2,
+    "combiner": true,
+    "map_input_records": 156,
+    "map_output_records": 438,
+    "shuffle_records": 20,
+    "shuffle_bytes": 339,
+    "reducer_input_records": [
+      4,
+      16
+    ],
+    "output_records": 5,
+    "seconds": 0.1335,
+    "counters": {}
+  },
+  {
+    "job": "apriori_pass_2",
+    "map_tasks": 4,
+    "reduce_tasks": 2,
+    "combiner": true,
+    "map_input_records": 156,
+    "map_output_records": 346,
+    "shuffle_records": 24,
+    "shuffle_bytes": 698,
+    "reducer_input_records": [
+      20,
+      4
+    ],
+    "output_records": 6,
+    "seconds": 0.1397,
+    "counters": {}
+  },
+  {
+    "job": "apriori_pass_3",
+    "map_tasks": 4,
+    "reduce_tasks": 2,
+    "combiner": true,
+    "map_input_records": 156,
+    "map_output_records": 58,
+    "shuffle_records": 4,
+    "shuffle_bytes": 168,
+    "reducer_input_records": [
+      0,
+      4
+    ],
+    "output_records": 1,
+    "seconds": 0.0984,
+    "counters": {}
+  },
+  {
+    "job": "salt_1_stage_a",
+    "map_tasks": 4,
+    "reduce_tasks": 4,
+    "combiner": false,
+    "map_input_records": 720,
+    "map_output_records": 720,
+    "shuffle_records": 720,
+    "shuffle_bytes": 11134,
+    "reducer_input_records": [
+      52,
+      289,
+      0,
+      379
+    ],
+    "output_records": 5,
+    "seconds": 0.0905,
+    "counters": {}
+  },
+  {
+    "job": "salt_1_stage_b",
+    "map_tasks": 4,
+    "reduce_tasks": 2,
+    "combiner": false,
+    "map_input_records": 5,
+    "map_output_records": 5,
+    "shuffle_records": 5,
+    "shuffle_bytes": 88,
+    "reducer_input_records": [
+      1,
+      4
+    ],
+    "output_records": 5,
+    "seconds": 0.054,
+    "counters": {}
+  },
+  {
+    "job": "salt_8_stage_a",
+    "map_tasks": 4,
+    "reduce_tasks": 4,
+    "combiner": false,
+    "map_input_records": 720,
+    "map_output_records": 720,
+    "shuffle_records": 720,
+    "shuffle_bytes": 12574,
+    "reducer_input_records": [
+      185,
+      178,
+      175,
+      182
+    ],
+    "output_records": 40,
+    "seconds": 0.0917,
+    "counters": {}
+  },
+  {
+    "job": "salt_8_stage_b",
+    "map_tasks": 4,
+    "reduce_tasks": 2,
+    "combiner": false,
+    "map_input_records": 40,
+    "map_output_records": 40,
+    "shuffle_records": 40,
+    "shuffle_bytes": 668,
+    "reducer_input_records": [
+      8,
+      32
+    ],
+    "output_records": 5,
+    "seconds": 0.0595,
+    "counters": {}
+  }
+]
